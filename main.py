@@ -3,7 +3,7 @@ from pathlib import Path
 PARTS = [
     "Brown butter, torn sourdough, flaky salt: ",
     "fry the bread in the nutty butter until the edges shatter, ",
-    "finish with salt \u2014 it tastes like a $28 small plate.",
+    "finish with salt \u2014 it tastes like a $28 restaurant small plate.",
 ]
 
 
